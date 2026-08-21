@@ -33,8 +33,12 @@ const visualObserver = new IntersectionObserver(
 
 visualSections.forEach((section) => visualObserver.observe(section));
 
+const mobileViewport = window.matchMedia("(max-width: 720px)");
+
 document.querySelectorAll(".sticker").forEach((sticker) => {
   sticker.addEventListener("click", () => {
+    if (mobileViewport.matches) return;
+
     sticker.classList.remove("is-moving");
     void sticker.offsetWidth;
     sticker.classList.add("is-moving");
