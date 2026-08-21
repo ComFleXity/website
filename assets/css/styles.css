@@ -49,10 +49,6 @@ a {
   font-weight: 500;
 }
 
-.mobile-break {
-  display: none;
-}
-
 nav {
   display: flex;
   gap: clamp(1rem, 3vw, 3rem);
@@ -375,17 +371,14 @@ h2,
   .services-text {
     width: 100%;
     max-width: 34rem;
+    word-break: keep-all;
+    overflow-wrap: break-word;
     text-wrap: pretty;
   }
 
   .about-text br,
   .services-text br {
     display: none;
-  }
-
-  .about-text .responsive-break,
-  .about-text .mobile-break {
-    display: block;
   }
 
   .about-logo {
