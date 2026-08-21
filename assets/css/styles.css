@@ -279,7 +279,7 @@ h2,
 }
 
 .services-copy {
-  width: min(100%, 64rem);
+  width: min(100%, 68rem);
   align-items: flex-start;
   text-align: left;
 }
@@ -390,7 +390,7 @@ h2,
 
 /* 콘텐츠 작성 전 임시 본문 스타일 */
 .page :is(h1, h2, p, a, span) {
-  font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
   font-weight: 500;
   line-height: 1.6;
   text-transform: none;
